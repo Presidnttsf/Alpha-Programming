@@ -19,6 +19,7 @@ container.innerHTML += `
 <img src=${item.thumbnail} width="200px" height="200px" border="1px solid black"/>
 <p>${item.price}$</P>   
 <p>${item.stock} left</P>
+<button>Add</button>
 </div>
 ` 
 
