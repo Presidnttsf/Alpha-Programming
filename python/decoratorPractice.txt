@@ -1,0 +1,219 @@
+# Python Practice – Decorators
+
+**Instructions:**
+- Solve each task using a decorator.
+- First implement the decorator without `@` syntax.
+- Then use `@decorator_name` syntax.
+- Do not modify the original function's logic.
+- Use an inner function and return it.
+
+## Part A: Decorators WITHOUT Function Parameters
+
+### Task 1: Welcome Decorator (Easy)
+Create a decorator named `welcome_decorator`.
+
+Requirements:
+- Print `"Welcome to Alpha Institute"` before executing the original function.
+- Execute the original function.
+- Print `"Thank you for visiting"` after execution.
+
+Original function:
+```python
+def greet():
+    print("Hello Students")
+
+greet()
+```
+
+### Task 2: Execution Logger (Easy)
+Create a decorator named `execution_logger`.
+
+Requirements:
+- Print `"Function started"` before execution.
+- Execute the original function.
+- Print `"Function completed"` after execution.
+
+Original function:
+```python
+def display():
+    print("Learning Python Decorators")
+
+display()
+```
+
+### Task 3: Uppercase Output (Intermediate)
+Create a decorator named `uppercase_decorator`.
+
+Requirements:
+- Execute the original function.
+- Convert its returned string into uppercase.
+- Return the uppercase result.
+
+Original function:
+```python
+def get_name():
+    return "tauseef akhtar"
+
+result = get_name()
+print(result)
+```
+
+Expected output:
+```text
+TAUSEEF AKHTAR
+```
+
+### Task 4: Repeat Execution (Intermediate)
+Create a decorator named `repeat_three_times`.
+
+Requirements:
+- Execute the original function three times.
+- Do not change the original function.
+
+Original function:
+```python
+def notification():
+    print("New notification received")
+
+notification()
+```
+
+### Task 5: Function Access Control (Intermediate)
+Create a decorator named `check_access`.
+
+Requirements:
+- Before executing the original function, check whether access is allowed.
+- If access is allowed, execute the function.
+- Otherwise, print `"Access Denied"`.
+
+Hint: Use a variable inside the decorator to represent access permission.
+
+Original function:
+```python
+def dashboard():
+    print("Welcome to Admin Dashboard")
+
+dashboard()
+```
+
+---
+
+## Part B: Decorators WITH Function Parameters
+
+**Important:** Use `*args` and `**kwargs` inside the inner function wherever appropriate.
+
+### Task 6: Uppercase Name (Easy)
+Create a decorator named `uppercase_name`.
+
+Requirements:
+- Accept a name parameter.
+- Convert the name into uppercase before passing it to the original function.
+
+Original function:
+```python
+def display(name):
+    print("Student Name:", name)
+
+display("tauseef")
+```
+
+Expected output:
+```text
+Student Name: TAUSEEF
+```
+
+### Task 7: Login Authentication (Intermediate)
+Create a decorator named `login_required`.
+
+Requirements:
+- Accept a username parameter.
+- If username is `"admin"`, execute the original function.
+- Otherwise, print `"Access Denied"`.
+
+Original function:
+```python
+def dashboard(username):
+    print("Welcome", username)
+
+dashboard("admin")
+dashboard("student")
+```
+
+### Task 8: Calculator Logger (Intermediate)
+Create a decorator named `calculator_logger`.
+
+Requirements:
+- Accept functions with multiple arguments.
+- Print `"Calculation started"` before execution.
+- Execute the original function.
+- Print `"Calculation completed"` after execution.
+
+Original functions:
+```python
+def add(a, b):
+    print("Sum:", a + b)
+
+def multiply(a, b):
+    print("Product:", a * b)
+
+add(10, 20)
+multiply(5, 4)
+```
+
+### Task 9: Double the Result (Advanced)
+Create a decorator named `double_result`.
+
+Requirements:
+- Execute the original function.
+- Capture its returned value.
+- Multiply the returned value by 2.
+- Return the final result.
+
+Original function:
+```python
+def calculate(a, b):
+    return a + b
+
+print(calculate(10, 20))
+```
+
+Expected output:
+```text
+60
+```
+
+### Task 10: Function Execution Details (Advanced)
+Create a decorator named `function_details`.
+
+Requirements:
+- Accept any number of positional and keyword arguments.
+- Print the function name.
+- Print all positional arguments.
+- Print all keyword arguments.
+- Execute the original function.
+- Return its result.
+
+Original function:
+```python
+def student_details(name, age, course):
+    return f"{name} is {age} years old and learning {course}"
+
+print(student_details("Tauseef", age=25, course="Python"))
+```
+
+---
+
+**Bonus Challenge:**
+
+Create a decorator that accepts its own parameter.
+
+For example:
+```python
+@repeat(3)
+def greet():
+    print("Hello Students")
+```
+
+The function should execute three times.
+
+**Learning Objective:** Understand higher-order functions, inner functions, closures, `*args`, `**kwargs`, function wrapping, and decorator syntax.
