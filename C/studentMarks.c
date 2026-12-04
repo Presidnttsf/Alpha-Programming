@@ -1,9 +1,8 @@
+
 #include <stdio.h>
 #include <string.h>
 int main()
 {
-    char name[] = "tauseef";
-    char *lname = "akhtar";
     char students[5][20] = {"Raj", "Komal", "Piyush", "Ahmed", "Avi"};
     int scores[5][3] = {
         {85, 86, 79},
@@ -25,7 +24,7 @@ printf("========================================\n");
 
         for(int j=0; j<3; j++){
             
-                printf("%d \n", scores[i][j]);
+                printf("Sub%d %d \n", j+1, scores[i][j]);
                 total += scores[i][j];
         }
             printf("========================================\n");
