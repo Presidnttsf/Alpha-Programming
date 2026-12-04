@@ -1,0 +1,32 @@
+    .card{
+        border: 1px solid red;
+        margin: 5px;
+        width: 250px;
+        height: 350px;
+    }
+    .card p{
+        margin: 5px;
+        font-size: larger;
+        color: green;
+    }
+     .search-box {
+        display: flex;
+        gap: 10px;
+        width: 350px;
+    }
+
+    input {
+        padding: 10px;
+        flex: 1;
+        border: 1px solid gray;
+        border-radius: 5px;
+    }
+
+    button {
+        padding: 10px 20px;
+        background: blue;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
